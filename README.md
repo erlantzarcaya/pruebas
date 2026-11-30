@@ -1,3 +1,3 @@
 # Proyecto Java - Calculadora
 
-Versión 1: suma.
+Versión 2: suma, resta y multiplicación.
