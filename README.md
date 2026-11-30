@@ -1,3 +1,5 @@
 # Proyecto Java - Calculadora
 
-Versión 2: suma, resta y multiplicación.
+Versión 3: suma, resta, multiplicación y división (con control de división entre cero).
+
+Ejecutar: `java src/Calculadora.java`
